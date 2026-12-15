@@ -9,4 +9,4 @@ This is a student's fork of the CUBE FDE cohort project. The student owns the wo
 - Do not edit `context/`. It is reference material.
 - Every build ends with a pull request using `.github/pull_request_template.md`.
 - Keep changes small and commits focused.
-- Run `make check` before opening a pull request.
+- Run `python checks/repo_sanity.py` before opening a pull request.
