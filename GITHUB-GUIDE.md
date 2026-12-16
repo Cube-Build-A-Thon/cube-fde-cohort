@@ -98,6 +98,8 @@ git merge template/main --allow-unrelated-histories
 
 Resolve any conflict with section 7 and ask if unsure.
 
+The first time you do this, Git sees two repos with no shared history, so every file that the course changed since you created your repo shows as a conflict. This is normal. For course files you did not edit (guides, `.github/`, `checks/`), keep the template's version: `git checkout --theirs <file>`. For files you did edit, keep both sides (section 7). Then `git add` and `git commit`. After this first merge, later updates are ordinary merges and conflict only where you and the course both changed the same lines.
+
 ## 7. Conflicts
 
 ```sh
