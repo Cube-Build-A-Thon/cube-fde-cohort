@@ -1,9 +1,12 @@
 name: ci
 
 on:
-  pull_request:
   push:
-    branches: [main, master]
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
 
 jobs:
   check:
@@ -12,6 +15,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-      - name: Repo sanity
+          python-version: "3.12"
+      - name: Repo sanity (required files, no data files, no env files)
         run: python checks/repo_sanity.py
+      - name: Fail if a secret-looking string is committed
+        run: |
+          if git grep -nIE '(sk-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{30,}|-----BEGIN (RSA |EC )?PRIVATE KEY-----)' -- . ':!*.md' ':!.github/workflows/ci.yml' ':!checks/repo_sanity.py'; then
+            echo "::error::Possible secret committed. Revoke it first, then ask for help."; exit 1; fi

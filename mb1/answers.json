@@ -1,0 +1,9 @@
+{
+  "top10_skus_by_contribution_margin": [],
+  "return_rate_by_category": {},
+  "skus_under_14_days_cover": [],
+  "tacos_by_sku": {},
+  "worst5_skus": [{"sku": "", "cause": ""}],
+  "reconciliation": {"order_revenue": null, "settlement_order_payments": null, "explained_items": []},
+  "data_issues_found": []
+}

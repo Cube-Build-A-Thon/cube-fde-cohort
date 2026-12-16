@@ -1,35 +1,32 @@
 # cube-fde-cohort
 
-The project repository for the CUBE Forward Deployed AI Engineer cohort. You work on one fictional client across the course: first as individual builds (MB1 to MB6), then as a team capstone.
+The starting repository for the CUBE Forward Deployed AI Engineer cohort. You create your own MB1 repository from it, then keep building in that repository: MB2 builds on your MB1 data and repo, and later builds build on those.
 
-**New here? Read [`START-HERE.md`](START-HERE.md) first.** This README is the short overview; the rules and steps are in the guides.
+**New here? Read [`START-HERE.md`](START-HERE.md) first.**
 
-**Status: skeleton.** The folders, the guides and the pull request template exist. The data, the briefs and the starter ontology are released week by week and are not here yet.
+**Client scenario (MB1):** the seller's founder says "we sell more every month but have less cash." Find out why.
 
 ## Where things are
 
-| Path | What is in it | Who edits it |
-|---|---|---|
-| `context/` | Information about the client and the project | Course team only |
-| `data/` | Synthetic data, with a version and a changelog | Course team only |
-| `builds/<build>/BRIEF.md`, `starter/` | The brief and starting files for a build | Course team only |
-| `builds/<build>/README.md`, `work/` | Your submission for that build | You |
-| `src/cube_fde/` | Small shared helpers | Course team only |
-| `checks/` | Checks you can run yourself. They test shape, not answers | Course team only |
-| `docs/` | `decisions.md` and `debt-log.md` | You |
-| `reference/` | Fallback material released after a build's due date | Course team only |
-| `capstone/` | The team template, copied out at capstone kickoff | Course team, then your team |
+| Path | What is in it |
+|---|---|
+| `briefs/` | The brief for each build, released when the build starts |
+| `mb1/` | Your MB1 work. `README.md` has the headings you must keep |
+| `data/` | Where the synthetic dataset goes **on your machine only**. Never committed |
+| `scripts/fetch_data.py` | Downloads the dataset and checks it |
+| `checks/` | The check CI runs. Shape only; it does not grade your answers |
+| `docs/` | Your `decisions.md` and `debt-log.md` |
+| `.github/` | The pull request template, issue templates and CI |
 
 ## Guides
 
 | File | Read it for |
 |---|---|
 | [`START-HERE.md`](START-HERE.md) | What this is and what your job is |
-| [`GITHUB-GUIDE.md`](GITHUB-GUIDE.md) | Fork, weekly update, branches, pull requests, review, conflicts |
+| [`GITHUB-GUIDE.md`](GITHUB-GUIDE.md) | Create your repo, branch, pull request, review, conflicts |
 | [`RULES.md`](RULES.md) | The numbered rules and how each is checked |
-| [`SUBMISSION-GUIDE.md`](SUBMISSION-GUIDE.md) | What to hand in, and the checklist |
+| [`SUBMISSION-GUIDE.md`](SUBMISSION-GUIDE.md) | What to hand in for each build |
 | [`FAQ.md`](FAQ.md) | Common questions |
-| [`docs/decisions.md`](docs/decisions.md) | How to record a design decision |
 
 ## Environment variables
 

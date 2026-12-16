@@ -1,22 +1,33 @@
-# secrets
+# Secrets: never in Git
 .env
 .env.*
 !.env.example
+*.pem
+*.key
 
-# local data stores and exports
+# Data: the dataset and anything made from it stay on your machine
+data/*
+!data/README.md
+!data/manifest.json
+*.csv
+*.parquet
+*.xlsx
 *.duckdb
 *.duckdb.wal
+*.db
 *.sqlite
+*.zip
 exports/
 
-# python
+# Python
+.venv/
 __pycache__/
 *.pyc
-.venv/
 .pytest_cache/
 .ruff_cache/
+.ipynb_checkpoints/
 
-# editor and OS
+# Editors and systems
 .vscode/
 .idea/
 .DS_Store
