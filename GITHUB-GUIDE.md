@@ -3,7 +3,7 @@
 How to work in your fork, week by week.
 
 ```text
-Official repository  (Cube-Buildathon/cube-fde-cohort)      <- upstream, course team only
+Official repository  (Cube-Build-A-Thon/cube-fde-cohort)      <- upstream, course team only
         │  fork
         ▼
 Your fork            (your-username/cube-fde-cohort)         <- your branches and pull requests
@@ -27,7 +27,7 @@ ssh -T git@github.com                                # or sign in with: gh auth 
 ```sh
 git clone https://github.com/<your-username>/cube-fde-cohort.git
 cd cube-fde-cohort
-git remote add upstream https://github.com/Cube-Buildathon/cube-fde-cohort.git
+git remote add upstream https://github.com/Cube-Build-A-Thon/cube-fde-cohort.git
 git remote -v                          # origin = your fork, upstream = the official repo
 python checks/repo_sanity.py           # should print PASS
 ```
