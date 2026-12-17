@@ -4,7 +4,7 @@ How to work in your repository.
 
 ```text
 Course template  (Cube-Build-A-Thon/cube-fde-cohort)     <- read only for you
-        │  "Use this template"
+        │  "Use this template" (do not fork)
         ▼
 Your repository  (your-username/your-repo)               <- your branches and pull requests
 ```
@@ -22,7 +22,7 @@ ssh -T git@github.com                                # or sign in with: gh auth 
 ## 1. Create your repository
 
 1. On the course repository page, click **Use this template**, then **Create a new repository**.
-2. Owner: your own account. Name: for example `fde-cube`. Visibility: **Public** unless the course team says otherwise. The data is synthetic and never goes into this repository, so nothing sensitive is in it, and public repositories let GitHub enforce branch rules later in the course.
+2. Owner: your own account. Name: for example `fde-cube`. Visibility: **Private**. Then add the course team as a collaborator (step 5 below). On a free plan GitHub does not enforce branch rules on a private repository, so reviewing before you merge is a habit you keep yourself.
 3. Clone it and run the check:
 
 ```sh
@@ -32,7 +32,8 @@ python checks/repo_sanity.py           # should print PASS
 ```
 
 4. Copy `.env.example` to `.env` and fill it in.
-5. If your trainer asks for it, turn on Actions: your repository's **Actions** tab, then enable workflows. CI runs on your pull requests.
+5. Add the course team as a collaborator: your repository's **Settings**, then **Collaborators**, then **Add people**, and enter `Cube-Buildathon`. Do the same for your data repository when you make it.
+6. If your trainer asks for it, turn on Actions: your repository's **Actions** tab, then enable workflows. CI runs on your pull requests.
 
 ## 2. Make your data
 
@@ -67,7 +68,7 @@ Use the imperative ("Add"), keep the first line short, and put one idea in each 
 
 ## 4. Review
 
-1. Add your reviewer as a collaborator (Settings, Collaborators) if your repository is private. Add them to your data repository too.
+1. Add your reviewer as a collaborator (Settings, Collaborators). Add them to your data repository too. Your review partner invites you to their repository the same way, so you can review theirs.
 2. Share your pull request with them and ask for a review. Nothing goes to a trainer.
 3. When you review: read every line, run what the README says, and leave at least two comments that say what to change and why.
 4. Merge only after the review and with CI green. Use **Squash and merge**, then delete the branch.
@@ -76,15 +77,15 @@ On a free GitHub plan nothing forces a review before merge. It is a convention: 
 
 ## 5. Check your work before you ask for review
 
-The lesson S03 check reads your branch and your pull request description. Save the description in a text file outside the repository, then:
+The lesson S03 check reads your branch and your pull request description. Save the description in a text file outside the repository (here `pr.md`, one folder up), then run this from the root of your repository:
 
 ```sh
-python <path to>/check.py <path to your clone> --pr pr.md
+python checks/s03_check.py . --pr ../pr.md
 ```
 
 ## 6. Getting course updates
 
-Your repository has no link to the template, so updates do not arrive on their own. When the course team publishes a fix or a new brief, the announcement says what changed. For briefs you only need to copy the new file. If the course team says to merge template changes:
+Your repository has no link to the template, so updates do not arrive on their own. When the course team publishes a fix or a new brief, the announcement says what changed. For briefs you only need to copy the new file. Your own work lives in `mb1/`, `docs/` and `data/README.md`; the course does not overwrite those. If the course team says to merge template changes:
 
 ```sh
 git remote add template https://github.com/Cube-Build-A-Thon/cube-fde-cohort.git

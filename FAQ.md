@@ -23,7 +23,7 @@ A build is judged on the data your seed made when you handed it in. A fix to the
 Use the template: **Use this template**, then **Create a new repository**. Do not fork it. See [`GITHUB-GUIDE.md`](GITHUB-GUIDE.md).
 
 **Can my repository be private?**
-Yes, but then you must add your reviewer as a collaborator, and GitHub on a free plan will not enforce branch rules on a private repository. Public is the default.
+Private is the default. Add the course team (`Cube-Buildathon`) and your review partner as collaborators (Settings, Collaborators). GitHub on a free plan does not enforce branch rules on a private repository, so you hold yourself to them.
 
 **Can I use Claude or Claude Code?**
 Yes. You are still the author. If you cannot explain a line, you cannot hand it in. Lessons teach each core mechanism by hand once before you use Claude Code for it.

@@ -43,7 +43,7 @@ The last column says how each rule is checked. "Convention" means GitHub does no
 ## 5. Review rules
 
 - A lab is handed in as a pull request in your repository, with a README. You share it with a classmate. They review it, and it is merged once they approve. Nothing goes to a trainer. A Loom is only for builds.
-- Add your reviewer as a collaborator (Settings, then Collaborators) before you ask for review, unless your repository is public.
+- Your repository is private. Add the course team (`Cube-Buildathon`) and your reviewer as collaborators (Settings, then Collaborators) before you ask for review.
 - When you review, leave at least two comments that say what to change and why. Mark small, optional points with "Nit:". Do not approve what you did not read or run.
 - Be specific and kind. Say what is good as well as what is wrong.
 
