@@ -34,7 +34,7 @@ Copy this into your pull request and tick each line honestly.
 | 5 | Debt log | Rows in `docs/debt-log.md` |
 | 6 | Loom | Link in the pull request, watchable without signing in |
 
-How you give the link to your pull request to the trainer (portal or cohort channel) is announced by the course team.
+A lab is handed in as a pull request with a README. You share the pull request with a classmate, they review it, and it is merged once they approve. Nothing goes to a trainer, and a Loom is only for builds. How a build is handed in for marking is announced by the course team.
 
 ## The prototype label
 
@@ -76,4 +76,4 @@ Say so at the top of the pull request: what is missing and why. Ask for help bef
 
 ## After you submit
 
-The live trainer reviews it once. You may be asked to explain a line. Keep the branch until the build is accepted.
+Your reviewer reads and runs it. You may be asked to explain a line. Keep the branch until the build is accepted.

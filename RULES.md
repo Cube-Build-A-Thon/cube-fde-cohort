@@ -1,6 +1,6 @@
 # Rules
 
-The last column says how each rule is checked. "Convention" means GitHub does not force it on a free plan, but your trainer still checks your pull request history.
+The last column says how each rule is checked. "Convention" means GitHub does not force it on a free plan, but your reviewer still checks your pull request history.
 
 ## 1. Repository rules
 
@@ -34,7 +34,7 @@ The last column says how each rule is checked. "Convention" means GitHub does no
 
 | # | Rule | Checked by |
 |---|---|---|
-| R11 | The data never goes into Git. Fetch it with `python scripts/fetch_data.py`. No data files, exports or `.duckdb` files in a commit. | CI check, S03 check |
+| R11 | The data never goes into this repository. Make it with the course's generator and push it to a separate private repository that holds only your data, shared with the people who can see this one. Record your seed and that repository's address in `data/README.md`. No data files, exports or `.duckdb` files in a commit. | CI check, S03 check |
 | R12 | All data is synthetic. Do not add real customer, employer or personal data, ever. | Review |
 | R13 | No secrets in the repository or its history: no keys, tokens, passwords or `.env` files. Names go in `.env.example`, values in `.env`. | CI secret scan |
 | R14 | If a secret is committed, **revoke it first**, then ask for help cleaning the history. Deleting the file or the commit does not make it safe. | Trainer |
@@ -42,7 +42,8 @@ The last column says how each rule is checked. "Convention" means GitHub does no
 
 ## 5. Review rules
 
-- Add your assigned reviewer as a collaborator (Settings, then Collaborators) before you ask for review, unless your repository is public.
+- A lab is handed in as a pull request in your repository, with a README. You share it with a classmate. They review it, and it is merged once they approve. Nothing goes to a trainer. A Loom is only for builds.
+- Add your reviewer as a collaborator (Settings, then Collaborators) before you ask for review, unless your repository is public.
 - When you review, leave at least two comments that say what to change and why. Mark small, optional points with "Nit:". Do not approve what you did not read or run.
 - Be specific and kind. Say what is good as well as what is wrong.
 

@@ -17,13 +17,11 @@ REQUIRED = [
     "briefs/MB1.md",
     "mb1/README.md",
     "data/README.md",
-    "data/manifest.json",
-    "scripts/fetch_data.py",
     "docs/decisions.md",
     "docs/debt-log.md",
 ]
 DATA_SUFFIXES = (".csv", ".parquet", ".xlsx", ".duckdb", ".db", ".sqlite", ".zip")
-ALLOWED_DATA = {"data/manifest.json"}
+ALLOWED_DATA = set()
 
 
 def tracked_files():

@@ -8,7 +8,6 @@
 # Data: the dataset and anything made from it stay on your machine
 data/*
 !data/README.md
-!data/manifest.json
 *.csv
 *.parquet
 *.xlsx

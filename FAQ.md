@@ -11,10 +11,13 @@ Yes, in four ways.
 Tell your trainer early. For builds the next one depends on, the course team may share a reference version after the due date. It comes after the deadline on purpose, so it cannot be used to solve the build it belongs to.
 
 **Why is the data not in my repository?**
-The data never goes into Git: it keeps the repository light, and it is how you would handle a client's data. Run `python scripts/fetch_data.py` to get it. The script checks that your files are identical to everyone else's.
+The data never goes into this repository: it keeps the repository light, and it is how you would handle a client's data. You make your own data with the course's generator and your own seed, and push it to a separate private repository that holds only your data. Your seed and that repository's address go in `data/README.md`.
 
-**What if the data changes after I hand in a build?**
-A build is judged against the data version it was released with. The data version is in `data/manifest.json`. A correction does not make your earlier build wrong.
+**Will my data match a classmate's?**
+No. Each student uses their own seed, so the data and the answers differ. The same seed always gives the same files, so the course team can regenerate yours.
+
+**What if the generator changes after I hand in a build?**
+A build is judged on the data your seed made when you handed it in. A fix to the generator does not make your earlier build wrong.
 
 **Do I fork or use the template?**
 Use the template: **Use this template**, then **Create a new repository**. Do not fork it. See [`GITHUB-GUIDE.md`](GITHUB-GUIDE.md).
@@ -26,19 +29,19 @@ Yes, but then you must add your reviewer as a collaborator, and GitHub on a free
 Yes. You are still the author. If you cannot explain a line, you cannot hand it in. Lessons teach each core mechanism by hand once before you use Claude Code for it.
 
 **Who pays for Claude?**
-Not decided yet. The course team will announce how students get access and any limit. Never put card details or keys in this repository.
+You pay for your own model usage. The course does not fund keys or credits. Set a spend limit on your key before the first call, and use Haiku while developing (lesson P3). For MB1, MB3, MB5 and MB6 you may use any provider, including free ones; trainer and Veda support covers Claude only. Never put card details or keys in this repository.
 
 **Does this work on Windows?**
 Not decided yet. The course team will announce whether native Windows or WSL is supported. The check runs with plain `python` on Windows.
 
 **Who reviews my pull request?**
-A classmate you are paired with, and then the live trainer once. The course team announces pairs.
+A classmate. You share your pull request with them, they review it, and it is merged once they approve. Nothing goes to a trainer.
 
 **Can I merge my own pull request?**
 Only after your reviewer has approved it and CI is green (R5 in [`RULES.md`](RULES.md)).
 
 **I committed a key. What do I do?**
-Revoke it first, in the provider's dashboard. Then ask your trainer for help cleaning the history. Deleting the commit does not make it safe.
+Revoke it first, in the provider's dashboard. Then ask the course team for help cleaning the history. Deleting the commit does not make it safe.
 
 **What counts as a finding?**
 Two documents or files that disagree, a missing file you need, or data that cannot be right. Open a `finding` issue on the course repository and write your assumption in `docs/decisions.md` while you wait.

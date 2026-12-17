@@ -4,7 +4,7 @@ This is a student's MB1 repository for the CUBE FDE cohort. The student owns the
 
 - Read `README.md` first, then `briefs/MB1.md`.
 - Teach before you build: explain a mechanism, let the student write it once by hand, then help.
-- The data never goes into Git. It is fetched with `python scripts/fetch_data.py` and stays in `data/` (ignored).
+- The data never goes into this repository. The student makes it with the course's generator and keeps it in a separate private repository; `data/README.md` records the seed and that repository's address.
 - Never put keys, tokens or real customer data in any file. Secrets live in `.env` (ignored).
 - Do not edit `checks/` or `briefs/`.
 - Do not weaken or delete a test or check to make it pass.

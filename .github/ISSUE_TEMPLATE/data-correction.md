@@ -1,9 +1,9 @@
 ---
-name: Data correction (the dataset looks wrong)
-about: A table, column or value in the synthetic dataset looks wrong
+name: Data correction (the generated data looks wrong)
+about: A table, column or value that the course's generator made looks wrong
 labels: data
 ---
-**Dataset version (from data/manifest.json):**
+**Seed you used (from data/README.md):**
 
 **Table and column:**
 
@@ -11,4 +11,4 @@ labels: data
 
 **The query or command that shows it (paste it, with the output):**
 
-Do not edit the downloaded data. The course team publishes a new version if the data is wrong.
+Do not edit the generated data. The course team fixes the generator if the data is wrong.

@@ -4,9 +4,11 @@ Due Monday 21 Dec. A pull request on your repo plus a 3 to 5 minute Loom (camera
 
 ## Scenario
 
-A marketplace seller says: "We sell more every month, but we keep less cash." You have a year of their data in seven tables (`docs/DATA-DICTIONARY.md`). Find out where the money goes and say what you would do first.
+A marketplace seller says: "We sell more every month, but we keep less cash." You have six months of their data in seven tables, made by the course's generator with your own seed (`docs/DATA-DICTIONARY.md`). Find out where the money goes and say what you would do first.
 
-Get the data with `python scripts/fetch_data.py`. It lands in `data/` and is never committed.
+Make your data with the generator, push it to a separate private repository, and record your seed and that repository in `data/README.md`. It is never committed here.
+
+Provider: any, if you call a model at all. Trainer and Veda support covers Claude only.
 
 ## Do this, with DuckDB
 
@@ -15,7 +17,7 @@ Get the data with `python scripts/fetch_data.py`. It lands in `data/` and is nev
 3. SKUs with under 14 days of stock cover.
 4. TACoS (ad spend divided by total sales) by SKU.
 5. The 5 worst SKUs by contribution margin, and the cause of each.
-6. Reconcile order revenue to the settlement payments. Explain the gap to within 1 percent of revenue. Report the second currency apart, not mixed in.
+6. Reconcile order revenue to the settlement payments. You do this once, here: S05 and SP-D01 teach it, and S05's five questions are these five. Explain the gap to within 1 percent of revenue. Report the second currency apart, not mixed in.
 7. List at least 3 data quality problems, how you found each, and what you did about it.
 
 ## Definitions
@@ -32,11 +34,11 @@ Where the data is unclear, choose, write the choice in `docs/decisions.md`, and 
 - Your numbers in `mb1/answers.json` (shape is given; add keys if you need).
 - `mb1/README.md` filled in: what it does, how to run it, results, one design decision, prototype label, the question it tests, debt log, Loom link.
 - Your SQL or notebook, runnable from a clean clone.
-- A pull request using the template. Review a classmate's.
+- A pull request using the template, shared with a classmate who reviews it. Review a classmate's too.
 
 ## Tests your work must pass
 
-- Margin, rate, cover and TACoS answers land within the tolerance of the checker's answers.
+- Margin, rate, cover and TACoS answers land within the tolerance of the answers computed from your own seed's data.
 - The reconciliation gap is explained to within 1 percent of revenue.
 - At least 3 real data problems are found and handled.
 - No data, keys or secrets in Git.
