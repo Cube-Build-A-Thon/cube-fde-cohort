@@ -22,6 +22,12 @@ A build is judged on the data your seed made when you handed it in. A fix to the
 **Do I fork or use the template?**
 Use the template: **Use this template**, then **Create a new repository**. Do not fork it. See [`GITHUB-GUIDE.md`](GITHUB-GUIDE.md).
 
+**Why `dev`, `stage` and `main` when my repository is small?**
+Because a client repository works this way, and S03 has you practise it: `main` is production and always deployable, `stage` is the release candidate under test, `dev` takes finished features, and each change is a short-lived `feature/` branch. You open pull requests into `dev` and promote forward, never backwards.
+
+**My repository has no `dev` branch.**
+You did not tick "Include all branches" when you used the template. Run `git branch stage`, `git branch dev` and `git push -u origin stage dev`, then set the default branch to `dev` in Settings, Branches. See [`GITHUB-GUIDE.md`](GITHUB-GUIDE.md).
+
 **Can my repository be private?**
 Private is the default. Add the course team (`Cube-Buildathon`) and your review partner as collaborators (Settings, Collaborators). GitHub on a free plan does not enforce branch rules on a private repository, so you hold yourself to them.
 

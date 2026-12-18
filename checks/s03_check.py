@@ -2,9 +2,10 @@
 
 Run from the root of your repository (or give the path to it instead of the dot):
     python checks/s03_check.py . --pr <file with your pull request description>
-        [--branch NAME] [--base main]
+        [--branch NAME] [--base dev|main]
 
---branch defaults to the branch you have checked out, --base to main. Copy your pull request
+--branch defaults to the branch you have checked out. --base defaults to dev if your repository has a dev
+branch (the ladder: main, stage, dev), otherwise to main. Copy your pull request
 description from GitHub into a text file for --pr. Nothing is changed and nothing goes over the
 network. Standard library and git only.
 """
@@ -58,9 +59,17 @@ def main(argv):
     ap.add_argument("repo")
     ap.add_argument("--pr", required=True, help="a text file holding your pull request description")
     ap.add_argument("--branch")
-    ap.add_argument("--base", default="main")
+    ap.add_argument("--base", help="the branch your pull request goes into; default dev if it exists, else main")
     a = ap.parse_args(argv[1:])
     repo = Path(a.repo).resolve()
+
+    def has_branch(name):
+        return any(subprocess.run(["git", "-C", str(repo), "rev-parse", "--verify", "--quiet", ref],
+                                  capture_output=True).returncode == 0
+                   for ref in (f"refs/heads/{name}", f"refs/remotes/origin/{name}"))
+
+    ladder = has_branch("dev")
+    a.base = a.base or ("dev" if ladder else "main")
     try:
         branch = a.branch or git(repo, "rev-parse", "--abbrev-ref", "HEAD").strip()
         base = git(repo, "merge-base", a.base, branch).strip()
@@ -74,6 +83,11 @@ def main(argv):
     print(f"Checking branch {branch} against {a.base}\n")
 
     report("the work is on its own branch, not the base", branch not in (a.base, "HEAD"), f"you are on {branch}")
+    if ladder:
+        missing = [n for n in ("main", "stage", "dev") if not has_branch(n)]
+        report("the ladder exists: main, stage and dev", not missing, "missing " + ", ".join(missing))
+        report("the branch is named feature/<change>", branch.startswith("feature/"),
+               f"{branch} does not start with feature/; rename it with: git branch -m feature/<change>")
 
     # Commits
     commits = git(repo, "rev-list", "--reverse", f"{base}..{branch}").split()

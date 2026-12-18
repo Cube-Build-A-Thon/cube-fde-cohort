@@ -10,4 +10,5 @@ This is a student's MB1 repository for the CUBE FDE cohort. The student owns the
 - Do not weaken or delete a test or check to make it pass.
 - Commits are small, one idea each, with messages in the imperative ("Add the orders loader").
 - Every change goes through a pull request using `.github/pull_request_template.md`.
+- Work on a `feature/<change>` branch cut from `dev`. Never commit straight to `dev`, `stage` or `main`. Work moves forward only: `dev`, then `stage`, then `main`.
 - Run `python checks/repo_sanity.py` before opening a pull request.

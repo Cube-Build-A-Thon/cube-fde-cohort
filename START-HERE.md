@@ -20,7 +20,7 @@ Early work affects later work. Read [`FAQ.md`](FAQ.md) ("Does last week's work a
 ## What is my job?
 
 1. Create your own repository from this template (see [`GITHUB-GUIDE.md`](GITHUB-GUIDE.md)).
-2. Do each build on its own branch and hand it in as a pull request in your repository.
+2. Do each build on its own `feature/` branch cut from `dev` and hand it in as a pull request into `dev` in your repository. Work moves up the ladder `dev`, `stage`, `main`, forward only.
 3. Explain your own work. Every build ends with a 3 to 5 minute Loom, camera on, your own voice. A build you cannot explain does not pass.
 4. Review a classmate's pull request when asked.
 5. Be honest. Say what you built, what you skipped, and what you are unsure about.

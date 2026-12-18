@@ -7,7 +7,7 @@ The last column says how each rule is checked. "Convention" means GitHub does no
 | # | Rule | Checked by |
 |---|---|---|
 | R1 | Your repository is yours: create it from the template, and do all your work in it. Do not push to the course template. Report problems with an issue on the course repository. | Review |
-| R2 | Work on branches. One branch is one change, merged by pull request. Do not force-push `main`. Do not rewrite merged history. | History |
+| R2 | Work on branches. One branch is one change, named `feature/<change>` and cut from `dev`, merged by pull request. Work moves forward only: `dev`, then `stage`, then `main`, each by pull request. Do not commit straight to `dev`, `stage` or `main`. Do not force-push them. Do not rewrite merged history. A hotfix is cut from `main` and merged back to `stage` and `dev`. | History, S03 check (names and the ladder), convention |
 | R3 | Do not edit `checks/` or `briefs/`. If something there looks wrong, open a `finding` issue. | Review |
 | R4 | One build is one pull request. The pull request uses `.github/pull_request_template.md` with What, Why, How tested and Risk filled in. | S03 check, reviewer |
 | R5 | Do not merge your own pull request unreviewed. The reviewer must have read it and run it. CI must be green before you merge. | Convention |
@@ -42,7 +42,7 @@ The last column says how each rule is checked. "Convention" means GitHub does no
 
 ## 5. Review rules
 
-- A lab is handed in as a pull request in your repository, with a README. You share it with a classmate. They review it, and it is merged once they approve. Nothing goes to a trainer. A Loom is only for builds.
+- A lab is handed in as a pull request into `dev` in your repository, with a README. You share it with a classmate. They review it, and it is merged once they approve. Promotions into `stage` and `main` are reviewed the same way. Nothing goes to a trainer. A Loom is only for builds.
 - Your repository is private. Add the course team (`Cube-Buildathon`) and your reviewer as collaborators (Settings, then Collaborators) before you ask for review.
 - When you review, leave at least two comments that say what to change and why. Mark small, optional points with "Nit:". Do not approve what you did not read or run.
 - Be specific and kind. Say what is good as well as what is wrong.
