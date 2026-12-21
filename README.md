@@ -12,7 +12,7 @@ The starting repository for the CUBE Forward Deployed AI Engineer cohort. You cr
 |---|---|
 | `briefs/` | The brief for each build, released when the build starts |
 | `mb1/` | Your MB1 work. `README.md` has the headings you must keep |
-| `data/` | `README.md` only. You generate your data with the course's generator, keep it in a separate private repository, and record the seed and that repository here. Data is never committed |
+| `data/` | `README.md` only. You generate your data with the course's generator (`cube-fde-cohort-data`), keep it in a separate private repository, and record the seed, the generator version and that repository here. Data is never committed |
 | `checks/` | The check CI runs. Shape only; it does not grade your answers |
 | `docs/` | Your `decisions.md` and `debt-log.md` |
 | `.github/` | The pull request template, issue templates and CI |

@@ -4,9 +4,17 @@ You make your own synthetic seller data with the course's data generator, then k
 
 ## Make it
 
-1. Get the generator from the course team. They will tell you where it lives and how to run it.
-2. Pick a seed (any number) and run it. The same seed always gives the same files, and your seed is yours, so your data and your answers differ from a classmate's.
-3. The generator's README says what each table holds, its grain, keys and columns, the time zone and currency, and how to load it into DuckDB with money as `DECIMAL`.
+1. Get the generator from the course's generator repository, at the release the course names (currently `v1.0.0`). It holds the generator only, no data:
+
+   ```sh
+   git clone https://github.com/Cube-Build-A-Thon/cube-fde-cohort-data.git
+   cd cube-fde-cohort-data
+   git checkout v1.0.0
+   python seller/generate.py --seed 12345 --out data      # use python3 on macOS or Linux
+   ```
+
+2. Pick your own seed (any whole number) instead of `12345`. The same seed and version always give the same files, and your seed is yours, so your data and your answers differ from a classmate's. Do not edit the generator.
+3. The generator's `seller/README.md` says what each table holds, its grain, keys and columns, the time zone and currency, and how to load it into DuckDB with money as `DECIMAL`.
 
 ## Upload it
 
@@ -16,10 +24,13 @@ Why a separate repository: this one must never hold data, and the S03 check fail
 
 ## Record it here
 
-Fill in these two lines and commit this file:
+Fill in these three lines and commit this file:
 
 - Seed used: `<your seed>`
+- Generator version: `<the tag you checked out, for example v1.0.0>` (`python seller/generate.py --version` prints it)
 - Data repository: `<https://github.com/your-username/fde-data>`
+
+The seed and the version together let the course team regenerate your data exactly.
 
 ## Do not
 
