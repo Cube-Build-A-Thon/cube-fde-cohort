@@ -7,13 +7,24 @@ The first thing to read after you create your repository. About five minutes.
 The CUBE Forward Deployed AI Engineer course gives you one fictional client from the first week to the last. You do not write a new throwaway exercise each week. You build a chain of work in one repository:
 
 ```text
-MB1  Analyze the seller's data
- └─ MB2  Put it behind an MCP server (uses MB1's data and repo)
-     └─ MB4  Reorder agent (uses MB2's tools)
-         └─ MB6  Evals and CI (run on MB4 or MB5)
-MB3  Discovery documents
-MB5  Contract and policy retrieval
+MB1  Data for AI: clean the seller's data, answer questions over it with Claude
+ └─ MB2  Tool-using assistant: tool use and an MCP server
+     └─ MB3  Discovery to agent: an agent with the Claude Agent SDK
+MB4  Knowledge pipeline: documents to a retrievable knowledge base
+ └─ MB5  Evals on your MB4 pipeline
+     └─ MB6  Ship it: deploy, observe, guard and review
 ```
+
+| Build | What you build | Kickoff | Demo |
+|---|---|---|---|
+| MB1 | Data for AI: profile, clean and structure a messy seller dataset, then answer seller questions over it with Claude | Mon Dec 21 | Mon Dec 28 |
+| MB2 | Tool-using assistant: LLM API with structured output and tool use, plus an MCP server over a mock client system | Mon Dec 28 | Mon Jan 4 |
+| MB3 | Discovery to agent: run a discovery brief, then build an agent with the Claude Agent SDK | Mon Jan 4 | Mon Jan 11 |
+| MB4 | Knowledge pipeline: documents to a retrievable knowledge base, modeled on a client ontology | Mon Jan 11 | Mon Jan 18 |
+| MB5 | Evals: golden dataset, grader and CI run on your MB4 pipeline | Mon Jan 18 | Mon Jan 25 |
+| MB6 | Ship it: containerize, deploy, add observability, guardrails and a security review | Mon Jan 25 | Mon Feb 1 |
+
+Kickoffs and demos happen in Monday Office Hours. Each brief is released at its kickoff.
 
 Early work affects later work. Read [`FAQ.md`](FAQ.md) ("Does last week's work affect this week?").
 

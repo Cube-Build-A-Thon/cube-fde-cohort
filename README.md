@@ -1,6 +1,6 @@
 # cube-fde-cohort
 
-The starting repository for the CUBE Forward Deployed AI Engineer cohort. You create your own MB1 repository from it, then keep building in that repository: MB2 builds on your MB1 data and repo, and later builds build on those.
+The starting repository for the CUBE Forward Deployed AI Engineer cohort. You create your own MB1 repository from it, then keep building in that repository: the six mini builds (MB1 to MB6) build on each other, and the briefs arrive one at a time.
 
 **New here? Read [`START-HERE.md`](START-HERE.md) first.**
 
