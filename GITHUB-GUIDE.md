@@ -56,7 +56,7 @@ git push -u origin stage dev
 
 ## 2. Make your data
 
-You make your own synthetic data with the course's generator and your own seed. Push the generated files to a **separate private repository** that holds only your data, and share it with your reviewer. This repository never holds data: `.gitignore` and CI keep it out. Record your seed and the data repository's address in `data/README.md`. Steps are in `data/README.md`.
+You make your own synthetic data with the course's generator (`Cube-Build-A-Thon/cube-fde-cohort-data`, which holds the generator only) and your own seed. Push the generated files to a **separate private repository** that holds only your data, and share it with your reviewer. This repository never holds data: `.gitignore` and CI keep it out. Record your seed, the generator version and the data repository's address in `data/README.md`. Steps are in `data/README.md`.
 
 ## 3. Branch, commit, pull request
 

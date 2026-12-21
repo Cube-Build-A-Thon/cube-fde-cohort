@@ -1,14 +1,16 @@
-# MB1: Seller analysis
+# MB1: Data for AI
 
-Due Monday 21 Dec. A pull request on your repo plus a 3 to 5 minute Loom (camera on, your own voice).
+Released Mon 21 Dec. Due Sun 27 Dec, 11:59 PM ET, so your work is in before the demos in Monday 28 Dec Office Hours. A pull request on your repo plus a 3 to 5 minute Loom (camera on, your own voice).
+
+Get set up in the build setup sessions on Wed 23 Dec and Sun 27 Dec.
 
 ## Scenario
 
 A marketplace seller says: "We sell more every month, but we keep less cash." You have six months of their data in seven tables, made by the course's generator with your own seed (`docs/DATA-DICTIONARY.md`). Find out where the money goes and say what you would do first.
 
-Make your data with the generator, push it to a separate private repository, and record your seed and that repository in `data/README.md`. It is never committed here.
+Make your data with the generator (`cube-fde-cohort-data`), push it to a separate private repository, and record your seed, the generator version and that repository in `data/README.md`. It is never committed here.
 
-Provider: any, if you call a model at all. Trainer and Veda support covers Claude only.
+Provider for step 8: any. Trainer and Veda support covers Claude only.
 
 ## Do this, with DuckDB
 
@@ -19,6 +21,7 @@ Provider: any, if you call a model at all. Trainer and Veda support covers Claud
 5. The 5 worst SKUs by contribution margin, and the cause of each.
 6. Reconcile order revenue to the settlement payments. You do this once, here: S05 and SP-D01 teach it, and S05's five questions are these five. Explain the gap to within 1 percent of revenue. Report the second currency apart, not mixed in.
 7. List at least 3 data quality problems, how you found each, and what you did about it.
+8. Answer three questions a seller would ask, over your cleaned data, with Claude. For each, show the question, what Claude was given, its answer, and whether the answer matches the number you computed in steps 1 to 7. Say where it was wrong or you could not trust it.
 
 ## Definitions
 
@@ -41,6 +44,7 @@ Where the data is unclear, choose, write the choice in `docs/decisions.md`, and 
 - Margin, rate, cover and TACoS answers land within the tolerance of the answers computed from your own seed's data.
 - The reconciliation gap is explained to within 1 percent of revenue.
 - At least 3 real data problems are found and handled.
+- The three Claude answers are checked against your own numbers.
 - No data, keys or secrets in Git.
 
 ## The Loom
