@@ -2,8 +2,8 @@
 
 **Does last week's work affect this week?**
 Yes, in four ways.
-1. *Code builds on code.* The MCP server you write in MB2 is used by the agent in MB4. The evals in MB6 run on your MB4 or MB5 system.
-2. *Everything shares the same data.* A mistake in how you read the data in MB1 can follow you into MB2, MB4 and MB5.
+1. *Code builds on code.* The tools you write in MB2 are used by the agent in MB3. The evals in MB5 run on your MB4 pipeline.
+2. *Everything shares the same data.* A mistake in how you read the data in MB1 can follow you into MB2 and MB3.
 3. *Later steps depend on earlier ones.* Your trainer will tell you what must be passed before you join a capstone team.
 4. *Skills carry forward.* The pull request flow and CI from the first weeks are used in every build after.
 
